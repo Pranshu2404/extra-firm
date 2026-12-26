@@ -1,0 +1,14 @@
+# How long browsers may keep the files that hardly ever change. Everything else is checked again on every visit
+/cast/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+/music/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+/still/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+/ui/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+/lib/*
+  Cache-Control: public, max-age=604800
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin

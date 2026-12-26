@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // The name becomes the first part of the address: https://extra-firm.YOUR-ACCOUNT.workers.dev
+  "name": "extra-firm",
+  "main": "server/worker.js",
+  "compatibility_date": "2026-04-20",
+  // The game: plain files, handed out free of charge and without limit
+  "assets": { "directory": "game" },
+  // The rooms: one small object for every two friends
+  "durable_objects": { "bindings": [{ "name": "ROOMS", "class_name": "Room" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Room"] }]
+}

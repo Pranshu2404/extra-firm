@@ -1,0 +1,14 @@
+{
+  "name": "extra-firm-web",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Extra Firm in the browser, with rooms for two friends. Runs on Cloudflare's free plan.",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "4.86.0"
+  }
+}
