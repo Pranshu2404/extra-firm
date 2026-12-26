@@ -4,6 +4,8 @@
   "name": "extra-firm",
   "main": "server/worker.js",
   "compatibility_date": "2026-04-20",
+  "workers_dev": true,
+  "preview_urls": false,
   // The game: plain files, handed out free of charge and without limit
   "assets": { "directory": "game" },
   // The rooms: one small object for every two friends
