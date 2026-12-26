@@ -104,8 +104,9 @@ export class Echo extends Duel{
     if(k=='flurry')for(let i=0;i<8;i++)this.at(t+i*.075,()=>this.say('swing',i));else if(k=='dark'){this.unseen=4;this.say('dark',5)}else if(k=='twin'){this.twin=TWIN;this.say('twin',1)}return true}
 }
 const r3=v=>Math.round(v*1e3)/1e3;
-/** the way there and back is shared: the chef's blades take a little longer on his own screen, and the tofu gets a little less warning, but never less than this much */
-export const share=lag=>min(.15,max(0,lag)*.5);
+/** the way there and back is shared: the chef's blades take a little longer on his own screen, and the tofu gets a little less warning. The slower the line the
+ *  more, but never more than MOST: that leaves it more time than it has against a chef on the same computer */
+export const MOST=.26, share=lag=>min(MOST,max(0,lag)*.6);
 /** how the block stands, in few words, and back again */
 const HOW=['x','ox','rot','om','pv','drop','vd','k','kv','q','qv','hold'];
 export const stance=S=>({p:S.poly.map(a=>[Math.round(a[0]*1e4)/1e4,Math.round(a[1]*1e4)/1e4,a[2]||0]),a:HOW.map(k=>Math.round(S[k]*1e4)/1e4),t:S.tip,n:S.tips});

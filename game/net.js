@@ -5,7 +5,7 @@
 import {Line,newCode,tidy} from './net-line.js';
 import {Direct} from './net-direct.js';
 import {Reel,pack,unpack} from './net-reel.js';
-import {stance,brief} from './atk-duel.js';
+import {stance,brief,MOST} from './atk-duel.js';
 import {outline} from './play-block.js';
 import {bounds} from './play-poly.js';
 import {ORDER} from './cast-info.js';
@@ -106,7 +106,7 @@ export class Online{
 
   /* on the tofu's side */
   /** the chef has cut. If none was ready the cut is sent back */
-  on_c(m){if(!this.on||!this.host)return;const D=this.g.duel();this.cuts=m.i;if(this.held||!D.cut(+m.x||0,+m.h||0,{T:max(.35,D.A.T-min(.15,max(0,+m.q||0))),h:{own:m.i}}))this.tell({k:'no',i:m.i})}
+  on_c(m){if(!this.on||!this.host)return;const D=this.g.duel();this.cuts=m.i;if(this.held||!D.cut(+m.x||0,+m.h||0,{T:max(.35,D.A.T-min(MOST,max(0,+m.q||0))),h:{own:m.i}}))this.tell({k:'no',i:m.i})}
   on_s(m){if(!this.on||!this.host)return;this.bigs=m.n;if(!this.held)this.g.special()}
   /** new blades in the air */
   thrown(y,L){if(!this.on||!this.host)return;for(const h of L)h.id=++this.ids;this.tell({k:'h',y,l:L.map(brief)})}
