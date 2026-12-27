@@ -16,7 +16,7 @@ A 3D game that runs in the browser. Seven chefs, the last one a boss who fights 
 
 ## The final boss: Julien, the Blade Prince
 
-<img src="docs/boss-julien.gif" width="100%" alt="Julien up close. A ring of knives turns around his head and two glowing eyes watch from the dark behind him. Then the shrine goes up in flames, and he grins.">
+<!-- <img src="docs/boss-julien.gif" width="100%" alt="Julien up close. A ring of knives turns around his head and two glowing eyes watch from the dark behind him. Then the shrine goes up in flames, and he grins."> -->
 
 He never touches a knife. They fly by themselves, and the fight is set to a piece of music written for it: every strike lands on the beat. Turn the sound on for him.
 
